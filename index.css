@@ -1,0 +1,93 @@
+.ubuntu-light {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.ubuntu-regular {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.ubuntu-medium {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.ubuntu-bold {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.ubuntu-light-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.ubuntu-regular-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.ubuntu-medium-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.ubuntu-bold-italic {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+body {
+    background-color: #0e0e0e;
+    font-size: 200;
+    color: white;
+}
+
+.nav {
+    color: white;
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.topLink {
+    color: grey;
+    cursor: pointer;
+    padding-left: 5px;
+}
+
+.center {
+    padding-top: 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.download_btn {
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 17px;
+    padding-right: 17px;
+    border-width: 0px;
+    border-radius: 3px;
+    color: white;
+    background-color: rgb(58, 100, 198);
+}
+
+.anchor {
+    color: rgb(93, 135, 234);
+}
+
+.anchor_pl {
+    padding-left: 5px;
+}
